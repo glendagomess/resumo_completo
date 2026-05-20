@@ -1,32 +1,109 @@
-body {
+ body {
     font-family: Arial;
     background-color:#BC8F8F;
     margin: 20px;
 }
-
-h1 {
-color: blue;
-background-color: #F4A460;
-}
-h1 {
-color: 	#FFDEAD;
-}
-}
-
-i {
-    color: gray;
-}
-
-b {
-    color: darkred;
-}
-
-h3 {
-font-family: Arial;
-color:#DC143C;
+h1{
+    color: #FFDEAD;
+    background-color: #F4A460;
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 10px;
 }
 
 h2{
- color:#800000
+    color: #800000;
+    margin-top: 30px;
 }
 
+
+h3{
+    color: #DC143C;
+    margin-top: 20px;
+}
+
+p{
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+i{
+    color: gray;
+}
+
+b{
+    color: darkred;
+}
+
+
+a{
+    color: #800000;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #DC143C;
+}
+
+
+ul, ol{
+    margin-left: 30px;
+}
+
+li{
+    margin-bottom: 8px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th{
+    background-color: #F4A460;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    border: 1px solid #aaa;
+    padding: 10px;
+}
+
+form{
+    background-color: #F4A460;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+input{
+    padding: 8px;
+    margin-top: 5px;
+    width: 100%;
+    max-width: 300px;
+}
+
+input[type="submit"]{
+    background-color: #800000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover{
+    background-color: #DC143C;
+}
+
+
+blockquote{
+    background-color: #F4A460;
+    padding: 15px;
+    border-left: 5px solid #800000;
+    font-style: italic;
+}
+}
