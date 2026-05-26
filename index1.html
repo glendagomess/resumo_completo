@@ -5,6 +5,7 @@
     <link href="css/style.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
+    <script src="scripts/main.js"></script>
     <h1>Capítulo 1  - Entendendo o básico</h1>
     <h3>Nesta parte, veremos uma visão geral dos termos importantes para o desenvolvimento web.</h3>
     <h2> 1. Cliente e servidor</h2>
@@ -378,5 +379,226 @@
         Com o conhecimento de regras, seletores, propriedades e layout,
         já é possível criar interfaces profissionais e bem estruturadas.
     </p>
+<h1>Capítulo 4: Tornando Páginas Web Interativas com JavaScript</h1>
+<p>Este capítulo apresenta os conceitos básicos do JavaScript, mostrando como criar páginas web interativas. Ele explica como usar variáveis, fazer cálculos, controlar ações com condições e repetições, além de organizar o código de forma reutilizável.
+</p>
+<h2>Incluindo JavaScript</h2>
+<p>O JavaScript pode ser adicionado a uma página web de diferentes formas. Organizando as pastas do projeto. O recomendado é separar os arquivos em pastas diferentes:</p>
+</p>styles → arquivos CSS, scripts → arquivos JavaScript</p>
+<p>Isso deixa o projeto mais organizado.  JavaScript normalmente é escrito em arquivos com extensão .js.</p>
+<p>
+O JavaScript possui diferentes funções para criar caixas de diálogo e permitir interação com o usuário.
+A função <code>alert()</code> exibe apenas uma mensagem na tela. Já a função
+<code>confirm()</code> mostra uma caixa de confirmação com opções como “OK” e “Cancelar”.
+Por fim, a função <code>prompt()</code> permite que o usuário digite alguma informação em uma caixa de entrada.
+</p>
+
+<pre><code>alert("Olá!");</code></pre>
+
+<pre><code>confirm("Deseja continuar?");</code></pre>
+
+<pre><code>prompt("Digite seu nome:");</code></pre>
+<h3>Usando o Console do Desenvolvedor</h3>
+
+<p>
+Durante o desenvolvimento em JavaScript, é muito importante testar funções e visualizar resultados intermediários do código. 
+Usar caixas de diálogo como <code>alert()</code> para isso pode se tornar cansativo, pois exige vários cliques do usuário.
+Por esse motivo, os navegadores modernos oferecem o <strong>Console do Desenvolvedor</strong>, uma ferramenta que permite exibir mensagens diretamente no navegador.
+</p>
+
+<p>
+O console faz parte das ferramentas de desenvolvimento e normalmente fica oculto. 
+Cada navegador possui uma forma diferente de acessá-lo:
+</p>
+
+<ul>
+    <li><strong>Chrome:</strong> View → Developer → JavaScript Console</li>
+    <li><strong>Firefox:</strong> Tools → Web Developer → Web Console</li>
+    <li><strong>Safari:</strong> Developer → Show Error Console</li>
+    <li><strong>Opera:</strong> Developer → Developer Tools → Console</li>
+    <li><strong>Microsoft Edge:</strong> tecla F12 ou Other Tools → Development Tools</li>
+</ul>
+
+<p>
+Para escrever mensagens no console, o JavaScript utiliza o objeto <code>console</code>, que possui vários métodos. 
+Um dos mais usados é o método <code>log()</code>, utilizado para exibir mensagens simples no console.
+</p>
+
+<pre><code>console.log("Olá Mundo");</code></pre>
+
+<p>
+Ao executar esse código e recarregar a página, a mensagem será exibida no Console do Desenvolvedor do navegador.
+</p>
+
+<p>
+Programar significa criar instruções para que o computador execute determinadas tarefas. 
+Essas tarefas podem envolver cálculos, automações ou soluções para problemas do dia a dia.
+O papel do programador é organizar uma sequência de passos que o computador deverá seguir para resolver um problema.
+</p>
+
+<p>
+Essa sequência de passos recebe o nome de <strong>algoritmo</strong>. 
+Um programa, também chamado de software ou aplicação, é formado por vários algoritmos trabalhando juntos.
+</p>
+
+<p>
+Os computadores funcionam internamente utilizando código binário, ou seja, combinações de zeros e uns.
+Esses valores representam sinais elétricos de ligado e desligado. 
+Porém, seria muito difícil para os humanos programarem diretamente usando apenas números binários.
+Por isso existem as linguagens de programação, como o JavaScript, que facilitam a comunicação com o computador por meio de palavras-chave e estruturas mais simples.
+</p>
+
+<p>
+As linguagens de programação oferecem diferentes recursos para ajudar no desenvolvimento de programas.
+Os principais conceitos do JavaScript são:
+</p>
+
+<ul>
+    <li>
+        <strong>Variáveis:</strong> armazenam valores que podem ser alterados durante a execução do programa.
+    </li>
+
+    <li>
+        <strong>Constantes:</strong> armazenam valores fixos que não podem ser modificados depois de definidos.
+    </li>
+
+    <li>
+        <strong>Tipos de dados:</strong> definem o tipo da informação armazenada, como números, textos ou valores lógicos.
+    </li>
+
+    <li>
+        <strong>Operadores:</strong> permitem realizar operações e cálculos, como soma, subtração e comparação.
+    </li>
+
+    <li>
+        <strong>Estruturas de controle:</strong> controlam o fluxo do programa utilizando condições e repetições.
+    </li>
+
+    <li>
+        <strong>Funções:</strong> blocos de código reutilizáveis que podem ser executados em diferentes partes do programa.
+    </li>
+
+    <li>
+        <strong>Objetos:</strong> agrupam dados relacionados de maneira organizada.
+    </li>
+
+    <li>
+        <strong>Classes:</strong> funcionam como modelos para criar objetos.
+    </li>
+
+    <li>
+        <strong>Arrays:</strong> estruturas usadas para armazenar vários valores em forma de lista.
+    </li>
+</ul>
+<h3>Variáveis, Constantes, Tipos de Dados e Operadores</h3>
+<h4>Definindo Variáveis</h4>
+<p>
+As variáveis são utilizadas para armazenar informações dentro de um programa JavaScript.
+Para criar uma variável, utiliza-se a palavra-chave <code>let</code>.
+</p>
+<p>
+Uma variável pode ser criada em duas etapas:
+primeiro acontece a declaração da variável e depois a atribuição de um valor.
+Essas duas etapas também podem ser feitas juntas em uma única linha.
+</p>
+<pre><code>let primeiroNome;
+primeiroNome = 'João';
+let sobrenome = 'Silva';
+console.log(primeiroNome);
+console.log(sobrenome);
+</code></pre>
+<h4>4.2.2 Constantes</h4>
+
+<p>
+Os valores das variáveis podem ser alterados durante a execução do programa.
+Porém, em algumas situações, é necessário manter um valor fixo que não poderá ser modificado.
+Para isso, o JavaScript utiliza as <strong>constantes</strong>.
+</p>
+<p>
+As constantes são criadas com a palavra-chave <code>const</code> e, depois de receberem um valor,
+esse valor não pode mais ser alterado.
+</p>
+<pre><code>const MAXIMO = 5000;
+console.log(MAXIMO);
+</code></pre>
+
+<p>
+O JavaScript possui diferentes tipos de dados para armazenar informações.
+Os principais tipos são:
+</p>
+<ul>
+    <li><strong>number:</strong> utilizado para números e cálculos matemáticos.</li>
+    <li><strong>string:</strong> utilizado para textos e conjuntos de caracteres.</li>
+    <li><strong>boolean:</strong> utilizado para valores lógicos, como verdadeiro ou falso.</li>
+    <li><strong>null:</strong> representa a ausência intencional de valor.</li>
+    <li><strong>undefined:</strong> indica que uma variável ainda não recebeu valor.</li>
+    <li><strong>object:</strong> utilizado para armazenar conjuntos de informações relacionadas.</li>
+</ul>
+
+<h4>Funções e Tratamento de Erros</h4>
+<p>
+Funções em JavaScript são usadas para agrupar blocos de código que podem ser reutilizados em diferentes partes do programa.
+</p>
+<h4>Definindo e Chamando Funções</h4>
+<p>
+Existem várias formas de criar funções em JavaScript.
+A primeira é a <strong>declaração de função</strong>, usando a palavra-chave <code>function</code>.
+</p>
+
+<pre><code>
+function imprimirNumerosDe1a10() {
+    for (let i = 1; i <= 10; i++) {
+        console.log(i);
+    }
+}
+</code></pre>
+<p>
+Depois de criada, a função pode ser chamada apenas usando seu nome seguido de parênteses.
+</p>
+
+<pre><code>
+imprimirNumerosDe1a10();
+</code></pre>
+
+<h4>Parâmetros de Funções</h4>
+<p>
+Funções ficam ainda mais úteis quando recebem valores externos, chamados de <strong>parâmetros</strong>.
+Esses valores são passados para a função e podem ser usados como variáveis internas.
+</p>
+<h3>Valores de Retorno em Funções</h3>
+<p>
+Além de receber parâmetros, as funções também podem devolver valores para o código que as chamou.
+Esse valor é chamado de <strong>valor de retorno</strong> e é definido com a palavra-chave <code>return</code>.
+</p>
+<pre><code>
+function soma(x, y) {
+    let resultado = x + y;
+    return resultado;
+}
+
+const z = soma(5, 6);
+console.log(z); // 11
+</code></pre>
+<p>
+Nesse exemplo, a função recebe dois números, realiza a soma e retorna o resultado.
+</p>
+<h4>Arrays</h4>
+<p>
+Arrays são listas que armazenam vários valores em sequência.
+</p>
+
+<pre><code>
+const nomes = ["João", "Maria", "Pedro"];
+
+console.log(nomes[0]);
+console.log(nomes[1]);
+console.log(nomes[2]);
+</code></pre>
+
+<p>
+Também é possível adicionar elementos em arrays:
+</p>
+
+
 </body>
 </html>
